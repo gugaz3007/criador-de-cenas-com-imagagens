@@ -1,0 +1,7 @@
+{
+  "name": "Messias Prime História Completa",
+  "description": "An AI-powered story generator that creates visual scenes based on your ideas and reference photos using Gemini 2.5 Flash Image.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
